@@ -1042,3 +1042,176 @@ footer {
     border: 1px solid #e0e3ff;
 
 }
+
+/* =========================
+   GALLERY BACKGROUND
+   ========================= */
+
+/* .gallery-page {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 140px 20px;
+
+    background: linear-gradient(120deg,
+            #cfd6ff,
+            #e6e9ff,
+            #f3f5ff,
+            #dfe4ff);
+
+    background-size: 300% 300%;
+
+    animation: galleryGradient 16s ease infinite;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+} */
+
+/* gradient animation */
+
+/* @keyframes galleryGradient {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+} */
+
+/* .gallery-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 600px;
+    height: 600px;
+
+    background: radial-gradient(circle,
+            rgba(255, 255, 255, 0.6),
+            transparent 70%);
+
+    top: -200px;
+    left: -200px;
+
+    filter: blur(80px);
+
+} */
+
+/* .gallery-page::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    background: radial-gradient(circle,
+            rgba(150, 160, 255, 0.55),
+            transparent 70%);
+
+    bottom: -200px;
+    right: -200px;
+
+    filter: blur(90px);
+
+} */
+
+.gallery-section {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+/* =========================
+   GALLERY GLASS CARD
+   ========================= */
+
+.gallery-section {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-bottom: 80px;
+
+    padding: 40px;
+
+    border-radius: 26px;
+
+    /* glass effect */
+
+    background: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+
+    /* glass border */
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    /* depth */
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.08),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+
+}
+
+.gallery-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 1px;
+
+    background: rgba(255, 255, 255, 0.6);
+
+    border-radius: 26px 26px 0 0;
+
+}
+
+.gallery-section h2 {
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+
+    letter-spacing: -0.4px;
+
+}
+
+.gallery-section h2 {
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+
+    letter-spacing: -0.4px;
+
+}

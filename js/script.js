@@ -5,7 +5,7 @@
 const groupPhoto = document.getElementById("groupPhoto");
 
 if (groupPhoto) {
-    groupPhoto.src = "img/group.png";
+    groupPhoto.src = "img/ancestors/group.png";
 
     groupPhoto.onclick = function () {
         openImage(this.src);
@@ -27,7 +27,7 @@ if (ancestorGrid) {
 
         let img = document.createElement("img");
 
-        img.src = `img/a${i}.png`;
+        img.src = `img/ancestors/a${i}.png`;
 
         img.onclick = function () {
             openImage(this.src);
@@ -37,7 +37,31 @@ if (ancestorGrid) {
     }
 }
 
+/* =========================
+   INAUGURATION EVENT
+   ========================= */
 
+const inaugurationGrid = document.getElementById("inaugurationGrid");
+
+if (inaugurationGrid) {
+
+    const totalImages = 12; // change to your image count
+
+    for (let i = 1; i <= totalImages; i++) {
+
+        let img = document.createElement("img");
+
+        img.src = `img/inauguration/${i}.jpg`;
+
+        img.onclick = function () {
+            openImage(this.src);
+        };
+
+        inaugurationGrid.appendChild(img);
+
+    }
+
+}
 /* =========================
    FAMILY PHOTOS
    ========================= */
@@ -61,49 +85,8 @@ if (familyGrid) {
         familyGrid.appendChild(img);
     }
 }
-const eventsGrid = document.getElementById("eventsGrid");
 
-if (eventsGrid) {
 
-    const totalEvents = 0;
-
-    for (let i = 1; i <= totalEvents; i++) {
-
-        let img = document.createElement("img");
-
-        img.src = `img/events/e${i}.jpg`;
-
-        img.onclick = function () {
-            openImage(this.src);
-        };
-
-        eventsGrid.appendChild(img);
-
-    }
-
-}
-
-const programGrid = document.getElementById("programGrid");
-
-if (programGrid) {
-
-    const totalPrograms = 0;
-
-    for (let i = 1; i <= totalPrograms; i++) {
-
-        let img = document.createElement("img");
-
-        img.src = `img/programs/p${i}.jpg`;
-
-        img.onclick = function () {
-            openImage(this.src);
-        };
-
-        programGrid.appendChild(img);
-
-    }
-
-}
 
 /* =========================
    HISTORY EXPAND / COLLAPSE
